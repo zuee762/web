@@ -7,6 +7,11 @@
 
     <title>Kurma Abhilaxman | Portfolio</title>
 
+    <meta name="theme-color" content="#f5f8ff">
+    <meta name="description" content="Portfolio of Kurma Abhilaxman — Computer Science student exploring machine learning, AI and creative technology.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -14,59 +19,39 @@
 
     <!-- Navigation -->
     <nav class="nav">
-        <div class="nav-name">Abhilaxman</div>
-
-        <div class="nav-links">
-            <a href="#hero">Home</a>
-            <a href="#about">About</a>
-            <a href="#details">Details</a>
-            <a href="#academics">Academics</a>
-            <a href="#internship">Internship</a>
-            <a href="#certs">Certificates</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+  <a class="nav-name" href="#hero"><span class="brand-mark">A.</span><span>abhilaxman<span class="brand-dot">.</span></span></a>
+  <div class="nav-links">
+    <a href="#hero">Home</a><a href="#about">About</a><a href="#details">Details</a>
+    <a href="#academics">Education</a><a href="#internship">Experience</a>
+    <a href="#certs">Credentials</a><a href="#contact" class="nav-contact">Let's talk ↗</a>
+  </div>
+</nav>
 
 
     <!-- Hero Section -->
     <section id="hero" class="hero">
-
-        <img src="pfp.jpg" class="profile" alt="Kurma Abhilaxman">
-
-        <h1>Kurma Abhilaxman</h1>
-
-        <h2 id="typing"></h2>
-
-        <p class="hero-location">
-            Sulthanabad, Peddapalli, Telangana, India
-        </p>
-
-        <div class="hero-buttons">
-
-            <a class="btn" href="ABHILAXMAN KURMA.docx" download>
-                Download Resume
-            </a>
-
-            <a class="btn linkedin"
-               href="https://www.linkedin.com/in/kurma-abhilaxman-810a38373/"
-               target="_blank">
-                LinkedIn
-            </a>
-
-            <a class="btn github"
-               href="https://github.com/zuee762"
-               target="_blank">
-                GitHub
-            </a>
-
-            <a class="btn mail"
-               href="mailto:abhilaxman.k@gmail.com?subject=Portfolio%20Inquiry">
-                Email 
-            </a>
-
-        </div>
-
-    </section>
+  <div class="hero-content">
+    <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · AI &amp; ML</div>
+    <p class="hero-pretitle">Hello, I'm</p>
+    <h1>Kurma <span>Abhilaxman</span></h1>
+    <h2 class="role-line"><span id="typing"></span><span class="typing-cursor">|</span></h2>
+    <p class="hero-intro">I build at the intersection of intelligent technology and creative thinking — exploring machine learning, AI systems and ideas that make a difference.</p>
+    <p class="hero-location">⌖ &nbsp;Sulthanabad, Peddapalli, Telangana, India</p>
+    <div class="hero-buttons">
+      <a class="btn primary-btn" href="ABHILAXMAN KURMA.docx" download>Download Resume <span>↓</span></a>
+      <a class="btn secondary-btn" href="https://github.com/zuee762" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn secondary-btn" href="https://www.linkedin.com/in/kurma-abhilaxman-810a38373/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn secondary-btn" href="mailto:abhilaxman.k@gmail.com">Email ↗</a>
+    </div>
+    <div class="hero-footnote"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div>
+    <div class="portrait-frame"><img src="pfp.jpg" class="profile" alt="Portrait of Kurma Abhilaxman"></div>
+    <div class="floating-note note-top"><span class="note-symbol">✳</span><span>Curious mind<br><b>Constantly evolving</b></span></div>
+    <div class="floating-note note-bottom"><span class="note-symbol">⌘</span><span>Focus<br><b>AI &amp; Machine Learning</b></span></div>
+  </div>
+</section>
 
 
     <!-- About -->
@@ -272,33 +257,7 @@
 </section>
 
 
-<!-- Fullscreen Image -->
-
-<div id="imageModal" class="image-modal" onclick="closeImage()">
-
-    <span class="close">&times;</span>
-
-    <img
-        id="enlargedImage"
-        class="enlarged-image"
-        onclick="event.stopPropagation()"
-    >
-
-</div>
-
-
-<!-- Image popup -->
-
-<div id="imageModal" class="image-modal" onclick="closeImage()">
-
-    <span class="close">&times;</span>
-
-    <img id="enlargedImage" class="enlarged-image">
-
-</div>
-
-
-    <!-- Certifications -->
+<!-- Certifications -->
     <section id="certs" class="section">
 
     <h2>Certifications & Achievements</h2>
@@ -312,7 +271,7 @@
          GROUP 1
     ========================== -->
 
-    <h3 class="cert-group-title"></h3>
+    <h3 class="cert-group-title">Featured credentials</h3>
 
     <div class="cert-group-1">
 
@@ -382,7 +341,7 @@
          GROUP 2
     ========================== -->
 
-    <h3 class="cert-group-title"></h3>
+    <h3 class="cert-group-title">Additional learning</h3>
 
     <div class="cert-group-2">
 
@@ -485,25 +444,7 @@
     </div>
 
 
-    <!-- FULLSCREEN IMAGE POPUP -->
-
-    <div
-        id="imageModal"
-        class="image-modal"
-        onclick="closeImage()"
-    >
-
-        <span class="close">&times;</span>
-
-        <img
-            id="enlargedImage"
-            class="enlarged-image"
-            onclick="event.stopPropagation()"
-        >
-
-    </div>
-
-</section>
+    </section>
 
     <!-- Contact -->
     <section id="contact" class="section contact-section">
@@ -548,6 +489,10 @@
 
     <script src="script.js"></script>
 
+<div id="imageModal" class="image-modal" role="dialog" aria-modal="true" aria-label="Image preview" onclick="closeImage()">
+  <button class="close" type="button" aria-label="Close image preview" onclick="closeImage()">&times;</button>
+  <img id="enlargedImage" class="enlarged-image" alt="Expanded certificate or internship image" onclick="event.stopPropagation()">
+</div>
 </body>
 
 </html>
