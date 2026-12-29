@@ -456,3 +456,18 @@ a{color:inherit}::selection{background:#c9d7ff;color:#17243b}
 @media(max-width:700px){
   .work-layout>#projects .projects-grid{grid-template-columns:minmax(0,1fr) !important}
 }
+
+
+/* Ensure the Certifications panel stretches across both left-side grid rows. */
+@media(min-width:981px){
+  .work-layout{
+    grid-template-rows:auto auto !important;
+    align-items:stretch !important;
+  }
+  .work-layout>#certs{
+    grid-row:1 / 3 !important;
+    height:auto !important;
+    min-height:0 !important;
+    align-self:stretch !important;
+  }
+}
