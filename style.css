@@ -251,3 +251,23 @@ a{color:inherit}::selection{background:#c9d7ff;color:#17243b}
   .swap-panels>.work-left{transform:none}
   .swap-panels>#certs{grid-column:1;grid-row:auto;height:auto}
 }
+
+
+/* Exact requested arrangement: 2 Internship top-left, 3 Projects bottom-left,
+   1 Certifications top-right. The lower-right grid cell stays intentionally empty. */
+.work-layout.swap-panels{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas:"internship certifications" "projects empty";
+  align-items:start;
+  gap:18px;
+}
+.work-layout.swap-panels>.work-left{display:contents}
+.work-layout.swap-panels>#internship{grid-area:internship;align-self:start}
+.work-layout.swap-panels>#projects{grid-area:projects;align-self:start;height:auto;min-height:0;display:flex;flex-direction:column}
+.work-layout.swap-panels>#projects .projects-grid{display:flex;flex-direction:column;gap:14px;flex:initial}
+.work-layout.swap-panels>#projects .project-card{flex:initial}
+.work-layout.swap-panels>#certs{grid-area:certifications;align-self:start;height:auto}
+@media(max-width:980px){
+  .work-layout.swap-panels{grid-template-columns:1fr;grid-template-areas:"internship" "certifications" "projects";gap:14px}
+}
