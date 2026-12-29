@@ -220,3 +220,34 @@ a{color:inherit}::selection{background:#c9d7ff;color:#17243b}
 @media(max-width:700px){
   .work-layout>#projects .project-links a{min-height:44px;padding:11px 19px;font-size:13px}
 }
+
+
+/* Swap the Projects and Certifications positions while retaining the same two-column composition. */
+.swap-panels{grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr)}
+.swap-panels>.work-left{grid-template-rows:auto auto;align-content:start}
+.swap-panels>.work-left>#projects{
+  grid-column:1/-1;
+  grid-row:auto;
+  height:auto;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+}
+.swap-panels>.work-left>#projects .projects-grid{
+  display:flex;
+  flex-direction:column;
+  flex:initial;
+  gap:14px;
+}
+.swap-panels>.work-left>#projects .project-card{flex:initial}
+.swap-panels>#certs{
+  grid-column:2;
+  grid-row:1;
+  height:100%;
+  align-self:stretch;
+}
+@media(max-width:980px){
+  .swap-panels{grid-template-columns:1fr}
+  .swap-panels>.work-left{transform:none}
+  .swap-panels>#certs{grid-column:1;grid-row:auto;height:auto}
+}
