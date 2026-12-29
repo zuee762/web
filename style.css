@@ -99,3 +99,12 @@ a{color:inherit}::selection{background:#c9d7ff;color:#17243b}
 @media(max-width:980px){#projects{grid-column:1/-1}.projects-grid{grid-template-columns:1fr 1fr}.projects-section .project-summary{min-height:0}}
 @media(max-width:700px){.projects-grid{grid-template-columns:1fr}.projects-section .project-card{padding:19px}.projects-section .project-summary{min-height:0}.projects-section .project-card-top{align-items:flex-start;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.projects-section .project-card,.projects-section .project-links a{transition:none}}
+
+
+/* Projects use the full dashboard width so both project cards remain readable. */
+#projects{grid-column:1/-1;width:100%;min-width:0}
+#projects .projects-grid{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+#projects .project-card{width:100%;min-width:0}
+@media(max-width:700px){
+  #projects .projects-grid{grid-template-columns:minmax(0,1fr)}
+}
